@@ -44,4 +44,21 @@ idade_nicolas = "14"
 print(type(idade_nicolas))
 idade_int = int(idade_nicolas)
 print(type(idade_int))
-nome_convertido = float(primeiro_nome_pessoa)
+#nome_convertido = float(primeiro_nome_pessoa)
+#ValueError: could not convert string to float: 'nicolas'
+
+#input é utilizado quando queremos ler dados da entrada padrão (telcaod). ela recebe um argumento do tiop]
+
+a = input("digite numerro")
+b = input("digita outro prr")
+a2 = float(a)
+b2 = float(b)
+print(a2+(b2*a2))
+
+palavra1 = "roberto"
+palavra2 = "palavra2"
+
+print(palavra1, palavra2)
+print(palavra1, palavra2, end = "...\n")
+print(palavra1, palavra2, sep="-")
+      
